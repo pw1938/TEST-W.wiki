@@ -14,3 +14,5 @@
 ## Shadow project:  
 **TEST-S**  
 [Shadow Project](https://github.com/pw1938/TEST-S) 
+
+## Wikis are used for communication between projects  
